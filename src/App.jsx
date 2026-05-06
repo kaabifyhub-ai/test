@@ -2,7 +2,7 @@
 export default function App() {
   return (
     <div>
-      hello
+      Welcome to React Course😇
     </div>
   )
 }
